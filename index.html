@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Achados Da Cati</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <div class="card-main">
+
+      <div class="counter-card">
+        <span class="counter-icon">✦</span>
+        <div class="counter-text">
+          <span class="counter-number" id="liveCounter">0</span>
+          <span class="counter-label">pessoas entraram hoje</span>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="profile-img-wrapper">
+          <div class="profile-border">
+            <img src="ImagemFoco.jpeg" alt="Achados Da Cati" class="profile-img">
+          </div>
+        </div>
+        <h1 class="hero-title">amiga, eu garimpo promoções da internet pra você…</h1>
+      </div>
+
+      <div class="description">
+        <p>Grupo gratuito com promoções exclusivas, cupons e achadinhos do dia a dia <span class="emoji">🎁</span></p>
+        <p class="urgency">⚠️ Vagas limitadas</p>
+      </div>
+
+      <div class="cta-section">
+        <a href="https://chat.whatsapp.com/KzOoJa7vDlzDDS4nX46qj2?mode=gi_t" class="btn-cta" id="btnWhatsapp" target="_blank" rel="noopener noreferrer">
+          <span class="btn-cta-content">
+            <span class="btn-cta-label">ENTRAR NO GRUPO</span>
+            <span class="btn-cta-badge">⚡ Vagas limitadas</span>
+          </span>
+          <span class="btn-cta-arrow">→</span>
+        </a>
+      </div>
+
+      <div class="social-section">
+        <a href="https://www.tiktok.com/@achados.catii?_r=1&_t=ZS-96m4WdimszM" class="btn-social btn-tiktok" target="_blank" rel="noopener noreferrer">
+          <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.29 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.89c.36 0 .71.07 1.03.2V9.69a6.44 6.44 0 0 0-1.03-.14 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.04a7.9 7.9 0 0 0 4.59 1.54v-3.4a4.77 4.77 0 0 1-1.59.51z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/achadosdacatii?igsh=Y3NwOHRqMDc0amZ5&utm_source=qr" class="btn-social btn-instagram" target="_blank" rel="noopener noreferrer">
+          <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer">
+        <p class="footer-niche">casa, beleza e utilidades</p>
+      </div>
+
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
